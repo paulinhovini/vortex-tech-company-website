@@ -13,10 +13,6 @@ Paulo Vinícius Gomes Gonçalves da Silva
 - Alterações realizadas por mim: `Footer` e `Navbar` nas demais páginas.
 - Os commits do repositório foram realizados por mim durante o desenvolvimento e organização do projeto.
 
-## Site publicado
-
-https://paulinhovini.github.io/website-institucional-vortex-tech/
-
 ## Tecnologias utilizadas
 
 | **Tecnologia** | **Utilização** |
